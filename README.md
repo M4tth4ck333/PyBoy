@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://raw.githubusercontent.com/Baekalfen/PyBoy/master/extras/README/pyboy10.svg" width="800">
+<img src="https://raw.githubusercontent.com/Baekalfen/PyBoy/master/extras/README/pyboy.svg" width="800">
 </p>
 
 <p align="center"><strong>If you have any questions, or just want to chat, <a href="https://discord.gg/wUbag3KNqQ">join us on Discord</a>.</strong></p>
@@ -17,7 +17,7 @@ Generate GIF with the layout and captions
     <tr>
       <td colspan=2 align="center"><a href=https://github.com/PWhiddy/PokemonRedExperiments>Train RL agents to play Pokemon Red</a>
       </td>
-      <td align="center"><a href=https://docs.pyboy.dk/plugins/index.html#rewind-time>Rewind any game</a><br>
+      <td align="center"><a href=https://www.pouet.net/prod.php?which=65997>Is That a Demo in Your Pocket?</a><br>
       </td>
     </tr>
     <tr>
@@ -32,7 +32,7 @@ Generate GIF with the layout and captions
         </div>
       </td>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/Baekalfen/PyBoy/master/extras/README/5.gif" width="250">
+        <img src="extras/README/pocket.gif" width="250">
       </td>
     </tr>
     <tr>
@@ -56,6 +56,21 @@ Generate GIF with the layout and captions
     </tr>
   </tbody>
 </table>
+
+Shameless Self-sponsorship
+==========================
+<p align="center">
+<a href="https://remotebanana.dk"><img alt="" src="extras/README/remotebanana-banner.gif" width="800" alt="Remote Banana — your Mac on your iPad, at hardware speed"></a>
+</p>
+
+Shamelessly sponsoring myself with [Remote Banana](https://remotebanana.dk) —
+the iPad app that puts your Mac, PC, and SSH on your iPad, so you can use your
+computer from the couch: Apple's built-in High Performance Screen Sharing,
+VNC, RDP and SSH, with hardware-decoded video at 60 fps.
+
+**One host is free with every protocol** — try it on your own Wi-Fi before paying anything. Want more hosts and the Full features? US$6.99 / €7.99 once, no subscription — less than a bundle of bananas 🍌
+
+Rest assured: PyBoy is and will always be free and open source.
 
 Getting Started
 ===============
